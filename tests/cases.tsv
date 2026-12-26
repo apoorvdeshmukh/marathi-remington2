@@ -1,0 +1,771 @@
+# Key sequences and the text they must type, separated by a tab.
+# Keys are named by the US keyboard: f, Shift+f, RAlt+f, Ctrl+Space, Ctrl+Shift+1, Space, Backspace.
+# \u200d and \u200c stand for ZWJ and ZWNJ.
+
+# Shree-Lipi RAMING2 help file, with each way to reach the third layer
+v	अ
+v k	आ
+b	इ
+b Shift+z	ई
+m	उ
+\ \ i	ऊ
+Shift+0	ऋ
+\ \ 4	ॠ
+,	ए
+, s	ऐ
+, Shift+w	ऍ
+v k s	ओ
+v k Shift+s	औ
+v k Shift+w	ऑ
+v a	अं
+v Shift+3	अः
+d	क
+d \ d	क्क
+d \ o	क्व
+d \ r	क्त
+\ \ h	क़
+[	ख
+[ z	ख्र
+\ \ j	ख़
+x	ग
+x \ u	ग्न
+\ \ k	ग़
+/	घ
+\ \ a	ङ
+\ \ a \ d	ङ्क
+\ \ a \ [	ङ्ख
+\ \ a \ x	ङ्ग
+\ \ a \ /	ङ्घ
+\ \ a \ Shift+[	ङ्क्ष
+\ \ a \ e	ङ्म
+p	च
+p \ p	च्च
+Shift+n	छ
+t	ज
+Shift+n \ o	छ्व
+t \ t	ज्ज
+Shift+.	झ
+Shift+v	ट
+Shift+v \ Shift+v	ट्ट
+Shift+v \ Shift+b	ट्ठ
+Shift+b	ठ
+Shift+b \ Shift+b	ठ्ठ
+Shift+m	ड
+Shift+m \ Shift+m	ड्ड
+Shift+m \ Shift+,	ड्ढ
+\ \ x	ड़
+Shift+,	ढ
+Shift+, \ Shift+,	ढ्ढ
+.	ण
+r	त
+Shift+f	थ
+n	द
+Shift+9	त्र
+\ \ p	त्त
+n \ /	द्घ
+n \ n	द्द
+n \ Shift+/	द्ध
+n \ u	द्न
+n \ c	द्ब
+n \ Shift+h	द्भ
+n \ e	द्म
+n \ ;	द्य
+n \ o	द्व
+n \ x	द्ग
+n z	द्र
+n =	दृ
+Shift+/	ध
+u	न
+u \ u	न्न
+i	प
+i z	प्र
+i \ r	प्त
+Shift+q	फ
+\ \ z	फ़
+c	ब
+Shift+h	भ
+e	म
+;	य
+j	र
+y	ल
+y \ y	ल्ल
+Shift+g	ळ
+o	व
+'	श
+Shift+'	ष
+Shift+' \ Shift+v	ष्ट
+Shift+' \ Shift+b	ष्ठ
+l	स
+l z	स्र
+l \ Shift+9	स्त्र
+g	ह
+g \ .	ह्ण
+g \ y	ह्ल
+g \ o	ह्व
+g \ u	ह्न
+g \ e	ह्म
+g \ ;	ह्य
+g z	ह्र
+Shift+j	श्र
+Shift+j \ p	श्च
+Shift+j \ o	श्व
+Shift+j \ u	श्न
+Shift+j \ y	श्ल
+\ \ 7	÷
+\ \ 8	×
+\ \ -	–
+\ \ =	—
+\ \ v	(
+Shift+1	।
+\ \ m	+
+\ \ g	ञ
+Shift+4	=
+\ \ c	‘
+\ \ s	ऽ
+\ \ f	्य
+Shift+]	द्ब
+\ \ b	)
+Shift+-	.
+Shift+[	क्ष
+Shift+k	ज्ञ
+1	१
+3	३
+4	४
+5	५
+6	६
+7	७
+8	८
+9	९
+Shift+2	/
+Shift+3	:
+Shift+5	-
+\ \ n	*
+Shift+8	द्व
+Shift+`	द्य
+\ \ o	ॐ
+d k	का
+f d	कि
+d h	की
+d q	कु
+d w	कू
+d =	कृ
+d s	के
+d Shift+s	कै
+d Shift+w	कॅ
+d Shift+w a	कँ
+d k s	को
+d k Shift+s	कौ
+d k Shift+w	कॉ
+d \ \ u	क्
+d a	कं
+d Shift+3	कः
+d Shift+z	र्क
+Ctrl+Space i	ऊ
+Ctrl+Space 4	ॠ
+Ctrl+Space h	क़
+Ctrl+Space j	ख़
+Ctrl+Space k	ग़
+Ctrl+Space a	ङ
+Ctrl+Space a \ d	ङ्क
+Ctrl+Space a \ [	ङ्ख
+Ctrl+Space a \ x	ङ्ग
+Ctrl+Space a \ /	ङ्घ
+Ctrl+Space a \ Shift+[	ङ्क्ष
+Ctrl+Space a \ e	ङ्म
+Ctrl+Space x	ड़
+Ctrl+Space p	त्त
+Ctrl+Space z	फ़
+Ctrl+Space 7	÷
+Ctrl+Space 8	×
+Ctrl+Space -	–
+Ctrl+Space =	—
+Ctrl+Space v	(
+Ctrl+Space m	+
+Ctrl+Space g	ञ
+Ctrl+Space c	‘
+Ctrl+Space s	ऽ
+Ctrl+Space f	्य
+Ctrl+Space b	)
+Ctrl+Space n	*
+Ctrl+Space o	ॐ
+d Ctrl+Space u	क्
+RAlt+Space i	ऊ
+RAlt+Space 4	ॠ
+RAlt+Space h	क़
+RAlt+Space j	ख़
+RAlt+Space k	ग़
+RAlt+Space a	ङ
+RAlt+Space a \ d	ङ्क
+RAlt+Space a \ [	ङ्ख
+RAlt+Space a \ x	ङ्ग
+RAlt+Space a \ /	ङ्घ
+RAlt+Space a \ Shift+[	ङ्क्ष
+RAlt+Space a \ e	ङ्म
+RAlt+Space x	ड़
+RAlt+Space p	त्त
+RAlt+Space z	फ़
+RAlt+Space 7	÷
+RAlt+Space 8	×
+RAlt+Space -	–
+RAlt+Space =	—
+RAlt+Space v	(
+RAlt+Space m	+
+RAlt+Space g	ञ
+RAlt+Space c	‘
+RAlt+Space s	ऽ
+RAlt+Space f	्य
+RAlt+Space b	)
+RAlt+Space n	*
+RAlt+Space o	ॐ
+d RAlt+Space u	क्
+
+# Special characters, single keys, words and edge cases
+d Shift+\	क्\u200d
+Ctrl+Shift+1 u	ॐ
+Ctrl+Shift+1 q	ऽ
+Ctrl+Shift+1 a	़
+Ctrl+Shift+1 r	ॄ
+Ctrl+Shift+1 .	।
+Ctrl+Shift+1 w	श्र
+Ctrl+Shift+1 Shift+4	₹
+Ctrl+Shift+1 g	॒
+Ctrl+Shift+1 [	[
+Ctrl+Shift+1 ]	]
+Ctrl+Shift+1 Shift+w	॰
+Ctrl+Shift+1 Shift+8	×
+Ctrl+Shift+1 /	÷
+Ctrl+Shift+1 l	ॢ
+Ctrl+Shift+1 Shift+l	ऌ
+Ctrl+Shift+1 k	ॣ
+Ctrl+Shift+1 Shift+k	ॡ
+Ctrl+Shift+1 Shift+\	॥
+Ctrl+Shift+1 -	—
+Ctrl+Shift+1 Shift+-	–
+Ctrl+Shift+1 '	॑
+Ctrl+Shift+1 Shift+'	᳚
+Ctrl+Shift+1 =	॒
+RAlt+\ u	ॐ
+RAlt+\ q	ऽ
+RAlt+\ a	़
+RAlt+\ r	ॄ
+RAlt+\ .	।
+RAlt+\ w	श्र
+RAlt+\ Shift+4	₹
+RAlt+\ g	॒
+RAlt+\ [	[
+RAlt+\ ]	]
+RAlt+\ Shift+w	॰
+RAlt+\ Shift+8	×
+RAlt+\ /	÷
+RAlt+\ l	ॢ
+RAlt+\ Shift+l	ऌ
+RAlt+\ k	ॣ
+RAlt+\ Shift+k	ॡ
+RAlt+\ Shift+\	॥
+RAlt+\ -	—
+RAlt+\ Shift+-	–
+RAlt+\ '	॑
+RAlt+\ Shift+'	᳚
+RAlt+\ =	॒
+\ \ \ u	ॐ
+\ \ \ q	ऽ
+\ \ \ a	़
+\ \ \ r	ॄ
+\ \ \ .	।
+\ \ \ w	श्र
+\ \ \ Shift+4	₹
+\ \ \ g	॒
+\ \ \ [	[
+\ \ \ ]	]
+\ \ \ Shift+w	॰
+\ \ \ Shift+8	×
+\ \ \ /	÷
+\ \ \ l	ॢ
+\ \ \ Shift+l	ऌ
+\ \ \ k	ॣ
+\ \ \ Shift+k	ॡ
+\ \ \ Shift+\	॥
+\ \ \ -	—
+\ \ \ Shift+-	–
+\ \ \ '	॑
+\ \ \ Shift+'	᳚
+\ \ \ =	॒
+Shift+d	क्
+Shift+x	ग्
+Shift+p	च्
+Shift+t	ज्
+Shift+r	त्
+Shift+u	न्
+Shift+i	प्
+Shift+c	ब्
+Shift+e	म्
+Shift+y	ल्
+Shift+l	स्
+Shift+o	व्
+h	ी
+q	ु
+w	ू
+=	ृ
+s	े
+Shift+s	ै
+0	०
+2	२
+RAlt+Shift+0	0
+RAlt+Shift+1	1
+RAlt+Shift+2	2
+RAlt+Shift+3	3
+RAlt+Shift+4	4
+RAlt+Shift+5	5
+RAlt+Shift+6	6
+RAlt+Shift+7	7
+RAlt+Shift+8	8
+RAlt+Shift+9	9
+`	?
+Shift+6	‘
+Shift+7	’
+-	%
+]	,
+RAlt+1	!
+RAlt+3	ः
+RAlt+r	₹
+RAlt+[	“
+RAlt+]	”
+RAlt+;	;
+RAlt+'	'
+RAlt+Shift+'	"
+RAlt+,	\u200c
+RAlt+.	\u200d
+k	ा
+Shift+a	ा
+Shift+z	र्
+z	्र
+Shift+=	्
+RAlt+u	्
+RAlt+a	ङ
+RAlt+g	ञ
+RAlt+h	क़
+RAlt+j	ख़
+RAlt+k	ग़
+RAlt+x	ड़
+RAlt+z	फ़
+RAlt+i	ऊ
+RAlt+4	ॠ
+RAlt+7	÷
+RAlt+8	×
+RAlt+-	–
+RAlt+=	—
+RAlt+v	(
+RAlt+m	+
+RAlt+c	‘
+RAlt+s	ऽ
+RAlt+b	)
+RAlt+n	*
+RAlt+o	ॐ
+RAlt+p	त्त
+RAlt+f	्य
+Shift+\	्\u200d
+Shift+w	ॅ
+a	ं
+RAlt+`	़
+Shift+;	रू
+d \	क्
+f Shift+L Shift+F r h	स्थिती
+Shift+/ e Shift+Z	धर्म
+e k x Shift+Z	मार्ग
+' k Shift+G k	शाळा
+v k b Shift+Z	आई
+' q n \ Shift+/	शुद्ध
+r j Shift+\ g k	तऱ्हा
+f u Shift+J \ p ;	निश्चय
+l \ \ p k	सत्ता
+\ \ i u	ऊन
+Shift+O ; o Shift+L Shift+F k	व्यवस्था
+v k Shift+W f Shift+Q l	ऑफिस
+d k Shift+W a x z s l	काँग्रेस
+e g k j k Shift+' \ Shift+V z	महाराष्ट्र
+n q Shift+3 [	दुःख
+i q . s	पुणे
+v k f .	आणि
+Shift+H k Shift+' k	भाषा
+f Shift+[ f r t	क्षितिज
+f ' Shift+[ .	शिक्षण
+f o Shift+` k Shift+F h Shift+Z	विद्यार्थी
+f o Shift+` k Shift+F \ ; k a Shift+Z u h	विद्यार्थ्यांनी
+l w ; Shift+Z	सूर्य
+o Shift+' k a Shift+Z i w o h Shift+Z	वर्षांपूर्वी
+d k ; Shift+Z d z e	कार्यक्रम
+n q l j Shift+\ ; k	दुसऱ्या
+f l f n \ Shift+/	सिद्धि
+c q n \ Shift+/ h	बुद्धी
+d Shift+\ Shift+'	क्\u200dष
+d Shift+Z	र्क
+[ \ ; k r h	ख्याती
+Shift+E k	म
+y k s d k a e Shift+/ \ ; s	लोकांमध्ये
+j k Shift+' \ Shift+V z h ;	राष्ट्रीय
+Shift+6 Shift+6 g k s Shift+7 Shift+7	“हो”
+d Shift+\ Backspace	क
+Shift+E Shift+\	म्\u200d
+f i z ;	प्रिय
+l a / Shift+' Shift+Z	संघर्ष
+Shift+K k u s ' \ o j	ज्ञानेश्वर
+u Shift+S Shift+0 Shift+Z Shift+R ;	नैर्ऋत्य
+m q l	ऊस
+c Shift+W a d	बँक
+v Shift+W i	ॲप
+f p Shift+U g	चिन्ह
+d \ Shift+' \ ; Shift+Z	र्क्ष्य
+e k Shift+. s Space u k o Space v i w o Shift+Z Space v k g s Shift+-	माझे नाव अपूर्व आहे.
+f u f Shift+J \ p r	निश्चित
+i f Shift+J \ p e	पश्चिम
+Shift+j h e a r	श्रीमंत
+Shift+j q r h	श्रुती
+f RAlt+p	त्ति
+f Ctrl+Space p	त्ति
+f Ctrl+Space z	फ़ि
+f RAlt+a	ङि
+1 0 Shift+3 3 0	१०:३०
+u k o Shift+3 Shift+3	नाव:
+l \ o r Shift+3	स्वतः
+Ctrl+Space Ctrl+Space d	क
+Ctrl+Shift+1 Ctrl+Shift+1 d	क
+j Ctrl+Shift+1 a	ऱ
+m q u	ऊन
+f r Ctrl+Space f	त्यि
+Ctrl+Space z Shift+z	र्फ़
+RAlt+Shift+1 RAlt+Shift+2	12
+f d Ctrl+Space u r	क्ति
+e \ \ i	मऊ
+e k Backspace \ \ i	मऊ
+e h Space \ \ i u	मी ऊन
+v f \ \ p	अत्ति
+f d \ \ p	कित्त
+d \ r \ \ i	क्तऊ
+Shift+e \ r	म्त
+d \ Shift+' \ e	क्ष्म
+d \ Shift+' \ e Shift+z	र्क्ष्म
+d \ r Shift+z	र्क्त
+\ \ z \ r	फ़्त
+f d \ r	क्ति
+o k \ \ a \ e ;	वाङ्मय
+i \ \ g \ p	पञ्च
+d \ \ \ Shift+\	क॥
+d \ \ r	कत
+f d a f p r Space f d a f p r	किंचित किंचित
+f f	ि
+d f Backspace	क
+d f Backspace r	कत
+e h Space f d r h	मी किती
+f Shift+z e	र्मि
+f l \ Shift+f	स्थि
+
+# Test passage (docs/test-passage.md)
+i q . \ ; k t o Shift+g Shift+p ; k Space , d k Space Shift+n k s Shift+v \ ; k Space [ s Shift+m \ ; k r Space Shift+0 r q t k Space v k f . Space f r p k Space Shift+/ k d Shift+v k Space Shift+h k \ \ i Space v k s a d k j Space j k g r Space g k s r s Shift+- Space v k Shift+' k Shift+, Space e f g Shift+u ; k r Space Shift+, x k a p k Space x Shift+m x Shift+m k Shift+v Space Shift+. k y k ] Space Shift+f a Shift+m Space o k j k Space l q Shift+v y k Space v k f . Space , s u Space n q i k j h Space v a Shift+/ k j Space i l j y k Shift+- Space v k t h Space Shift+e g . k y h ] Space Shift+6 c k Shift+g k a u k s ] Space v k Shift+s Shift+' Shift+/ Space / s r y s Space d k ` Space m Shift+` k Space l w ; k s Shift+z n ; k i w o h Shift+z Space v k i Shift+y ; k y k Space f o Shift+b \ Shift+b y k Shift+p ; k Space n ' Shift+z u k y k Space t k ; p s Space v k g s Shift+- Shift+7	पुण्याजवळच्या एका छोट्या खेड्यात ऋतुजा आणि तिचा धाकटा भाऊ ओंकार राहत होते. आषाढ महिन्यात ढगांचा गडगडाट झाला, थंड वारा सुटला आणि ऐन दुपारी अंधार पसरला. आजी म्हणाली, ‘बाळांनो, औषध घेतले का? उद्या सूर्योदयापूर्वी आपल्याला विठ्ठलाच्या दर्शनाला जायचे आहे.’
+' k Shift+g s r Space Shift+k k u s ' \ o j Space l j k a u h Space f o Shift+` k Shift+f \ ; k a Shift+z u k Space o k \ \ a \ e ; ] Space f o Shift+k k u ] Space b f r g k l Space v k f . Space l a Shift+l d = r Space f ' d o y s Shift+- Space i \ \ g \ p r a Shift+9 k r h y Space x k s Shift+' \ Shift+v Space , s d w u Space l o Shift+z t . Space i k s Shift+v Space Shift+/ Shift+; u Space g l y s Shift+- Space v Shift+w Shift+m Shift+- Space Shift+j h d k a r Space v k Shift+w f Shift+q l e Shift+/ w u Space c Shift+w a d s r Space x s y s Space v k f . Space Shift+r ; k a u h Space u o k Space i \ \ p k ] Space Shift+n Shift+9 h Space o Space Shift+; i s j h Space / Shift+m \ ; k Shift+g Space / s r y s Shift+-	शाळेत ज्ञानेश्वर सरांनी विद्यार्थ्यांना वाङ्मय, विज्ञान, इतिहास आणि संस्कृत शिकवले. पञ्चतंत्रातील गोष्ट ऐकून सर्वजण पोट धरून हसले. ॲड. श्रीकांत ऑफिसमधून बँकेत गेले आणि त्यांनी नवा पत्ता, छत्री व रूपेरी घड्याळ घेतले.
+n q l j Shift+\ ; k Space f n o ' h ] Space 1 5 Shift+2 0 8 Shift+2 2 0 2 6 Space j k s t h Space l d k Shift+g h Space 9 Shift+3 3 0 Space o k t r k ] Space x z k e i a p k ; r h r Space j k Shift+' \ Shift+v z h ; Space d k ; Shift+z d z e Space Shift+. k y k Shift+- Space 3 4 7 6 Space y k s d k a i Shift+s d h Space 6 5 - Space y k s d Space \ \ v Shift+e g . t s Space l q e k j s Space 2 2 6 0 \ \ b Space m i f Shift+l Shift+f r Space g k s r s Shift+- Space Shift+6 m Shift+] k s Shift+/ u Shift+7 Space l Shift+h s r Space d k Shift+w a x z s l Shift+5 Shift+h o u k t o Shift+g Space r j Shift+\ g s r j Shift+\ g s p h Space Shift+q q y s Space v k f . Space Shift+. s a Shift+m s Space y k o y s Space g k s r s Shift+- Space Shift+q y d k o j Space f y f g y s Space g k s r s Shift+3 Shift+3 Space , d h Space Shift+4 Space c Shift+g Shift+-	दुसऱ्या दिवशी, १५/०८/२०२६ रोजी सकाळी ९:३० वाजता, ग्रामपंचायतीत राष्ट्रीय कार्यक्रम झाला. ३४७६ लोकांपैकी ६५% लोक (म्हणजे सुमारे २२६०) उपस्थित होते. ‘उद्बोधन’ सभेत काँग्रेस-भवनाजवळ तऱ्हेतऱ्हेची फुले आणि झेंडे लावले होते. फलकावर लिहिले होते: एकी = बळ.
+b Shift+z ' \ o j k Shift+p ; k Space d = i s u s Space n q Shift+3 [ Space f d a f p r Space d e h Space Shift+. k y s ] Space f u ' \ p ; Space n = Shift+, Space Shift+. k y k Space v k f . Space u Shift+s Shift+0 Shift+z Shift+r ; Space f n ' s Shift+p ; k Space Shift+8 k j k r w u Space f Shift+[ f r t k o j p k Space p a n z Space f n l y k Shift+- Space Shift+m k Shift+w Shift+d Shift+v j Space Shift+o ; k l k a u h Space d Shift+w e s j Shift+\ ; k u s Space Shift+t o k j h p s Space ' s r ] Space x k o k r y h Space Shift+i ; k \ \ i Space v k f . Space Shift+x y k l Shift+h j Space r k d k p k Space Shift+q k s Shift+v k s Space d k Shift+, y k ] Space r s Shift+o g k Space ' Shift+c n Space v i q j s Space i Shift+m y s Shift+- Space \ \ i u ] Space i k \ \ i l ] Space o k j k Space ; k a p h Space i o k Shift+z Space u Space d j r k Space l o k a Shift+z u h Space d k Shift+s r q d k u s Space Shift+v k Shift+g \ ; k Space o k t o Shift+y ; k Space Shift+1 Space l Shift+r ; e s o Space t ; r s Space Shift+1 Shift+1	ईश्वराच्या कृपेने दुःख किंचित कमी झाले, निश्चय दृढ झाला आणि नैर्ऋत्य दिशेच्या द्वारातून क्षितिजावरचा चंद्र दिसला. डॉक्टर व्यासांनी कॅमेऱ्याने ज्वारीचे शेत, गावातली प्याऊ आणि ग्लासभर ताकाचा फोटो काढला, तेव्हा शब्द अपुरे पडले. ऊन, पाऊस, वारा यांची पर्वा न करता सर्वांनी कौतुकाने टाळ्या वाजवल्या । सत्यमेव जयते ॥
+
+# Every entry of the typing chart
+m q	ऊ
+v Shift+w	ॲ
+d e Shift+g	कमळ
+u Shift+d d h	नक्की
+[ \	ख्
+[ Shift+m w	खडू
+x o r	गवत
+Shift+x y k l	ग्लास
+/ \	घ्
+/ j	घर
+f o / \ u	विघ्न
+\ \ a \	ङ्
+p g k	चहा
+l Shift+p p k	सच्चा
+Shift+n \	छ्
+Shift+n Shift+9 h	छत्री
+t g k t	जहाज
+Shift+t o k j h	ज्वारी
+Shift+. \	झ्
+Shift+. k Shift+m	झाड
+\ \ g \	ञ्
+Shift+v \	ट्
+Shift+v k s i h	टोपी
+e k s Shift+b \ ; k	मोठ्या
+Shift+b \	ठ्
+Shift+b l k	ठसा
+f o Shift+b \ Shift+b y	विठ्ठल
+Shift+m \	ड्
+Shift+m c k	डबा
+[ s Shift+m \ ; k r	खेड्यात
+Shift+, \	ढ्
+Shift+, x	ढग
+. \	ण्
+c k .	बाण
+i q . \ ; k r	पुण्यात
+r k Shift+v	ताट
+Shift+r ; k u s	त्याने
+Shift+f \	थ्
+Shift+f o k	थवा
+r Shift+f \ ;	तथ्य
+n \	द्
+n x Shift+m	दगड
+x n \ n h	गद्दी
+Shift+/ \	ध्
+Shift+/ u q Shift+' \ ;	धनुष्य
+Shift+/ \ ; k u	ध्यान
+u Shift+g	नळ
+v Shift+u u	अन्न
+i r a x	पतंग
+x Shift+i i k	गप्पा
+Shift+q \	फ्
+Shift+q w y	फूल
+e q Shift+q \ r	मुफ्त
+c n d	बदक
+' Shift+c n	शब्द
+Shift+h \	भ्
+Shift+h k t h	भाजी
+v Shift+h \ ; k l	अभ्यास
+e x j	मगर
+r q Shift+e g h	तुम्ही
+; \	य्
+; '	यश
+' ; \ ; k	शय्या
+j Shift+\	ऱ्
+j Shift+l r k	रस्ता
+y l w .	लसूण
+x Shift+y y h	गल्ली
+o t u	वजन
+Shift+o ; o Shift+l Shift+f k	व्यवस्था
+' \	श्
+' g j	शहर
+f u ' \ p ;	निश्चय
+Shift+' \	ष्
+f o Shift+' ;	विषय
+d = Shift+' \ .	कृष्ण
+l l k	ससा
+Shift+l o Shift+p Shift+n	स्वच्छ
+g \	ह्
+g j .	हरण
+c z k g \ e .	ब्राह्मण
+Shift+g \	ळ्
+c k Shift+g	बाळ
+Shift+v k Shift+g \ ; k	टाळ्या
+Shift+[ \	क्ष्
+Shift+[ e k	क्षमा
+y Shift+[ \ e h	लक्ष्मी
+Shift+k \	ज्ञ्
+f o Shift+k k u	विज्ञान
+j q	रु
+d z	क्र
+j Shift+\ ; k	ऱ्या
+j Shift+\ g	ऱ्ह
+; k Shift+z	र्या
+f e Shift+z	र्मि
+f i z	प्रि
+Shift+v z	ट्र
+Shift+m z	ड्र
+Shift+j h	श्री
+Shift+l Shift+9	स्त्र
+Shift+f \ ; Shift+z	र्थ्य
+Shift+d d	क्क
+Shift+d r	क्त
+Shift+d ;	क्य
+Shift+d y	क्ल
+Shift+d o	क्व
+Shift+[ \ ;	क्ष्य
+[ \ ;	ख्य
+Shift+x u	ग्न
+Shift+x ;	ग्य
+Shift+x y	ग्ल
+/ \ ;	घ्य
+Shift+p p	च्च
+Shift+p Shift+n	च्छ
+Shift+p ;	च्य
+Shift+t t	ज्ज
+Shift+t ;	ज्य
+Shift+t o	ज्व
+\ \ g \ p	ञ्च
+\ \ g \ t	ञ्ज
+Shift+v \ ;	ट्य
+Shift+b \ ;	ठ्य
+Shift+m \ ;	ड्य
+Shift+, \ ;	ढ्य
+. \ Shift+m	ण्ड
+. \ ;	ण्य
+Shift+r r	त्त
+Shift+r Shift+r o	त्त्व
+Shift+r u	त्न
+Shift+r e	त्म
+Shift+r ;	त्य
+Shift+r o	त्व
+Shift+r l	त्स
+Shift+f \ ;	थ्य
+Shift+/ \ ;	ध्य
+Shift+/ \ o	ध्व
+Shift+u r	न्त
+Shift+u n	न्द
+Shift+u u	न्न
+Shift+u e	न्म
+Shift+u ;	न्य
+Shift+u g	न्ह
+Shift+i r	प्त
+Shift+i u	प्न
+Shift+i i	प्प
+Shift+i ;	प्य
+Shift+i y	प्ल
+Shift+i l	प्स
+Shift+q \ r	फ्त
+Shift+c n	ब्द
+Shift+c Shift+/	ब्ध
+Shift+c c	ब्ब
+Shift+c ;	ब्य
+Shift+h \ ;	भ्य
+Shift+e u	म्न
+Shift+e i	म्प
+Shift+e c	म्ब
+Shift+e e	म्म
+Shift+e ;	म्य
+Shift+e g	म्ह
+; \ ;	य्य
+Shift+y d	ल्क
+Shift+y i	ल्प
+Shift+y y	ल्ल
+Shift+y ;	ल्य
+Shift+y g	ल्ह
+Shift+o ;	व्य
+Shift+o g	व्ह
+' \ p	श्च
+' \ u	श्न
+' \ ;	श्य
+' \ y	श्ल
+' \ o	श्व
+Shift+' \ d	ष्क
+Shift+' \ .	ष्ण
+Shift+' \ i	ष्प
+Shift+' \ e	ष्म
+Shift+' \ ;	ष्य
+Shift+l d	स्क
+Shift+l Shift+v	स्ट
+Shift+l r	स्त
+Shift+l Shift+f	स्थ
+Shift+l u	स्न
+Shift+l i	स्प
+Shift+l Shift+q	स्फ
+Shift+l e	स्म
+Shift+l ;	स्य
+Shift+l o	स्व
+Shift+g \ ;	ळ्य
+Shift+1 Shift+1	॥
+1 Shift+3	१:
+d Shift+3 Shift+3	क:
+Shift+6 Shift+6	“
+Shift+7 Shift+7	”
+d \ \ \ r	कॄ
+d \ \ \ l	कॢ
+t \ \ \ a	ज़
+Shift+, \ \ \ a	ढ़
+v k g s	आहे
+u k g h	नाही
+g k s r s	होते
+e y k	मला
+v k Shift+e g h	आम्ही
+Shift+r ; k a u h	त्यांनी
+Shift+r ; k a Shift+p ; k	त्यांच्या
+; k a Shift+p ; k	यांच्या
+Shift+e g . w u	म्हणून
+Shift+e g . t s	म्हणजे
+f d a o k	किंवा
+i j a r q	परंतु
+d k j .	कारण
+; s Shift+f s	येथे
+r s Shift+o g k	तेव्हा
+i q Shift+u g k	पुन्हा
+l o Shift+z	सर्व
+i z Shift+r ; s d	प्रत्येक
+f d a f p r	किंचित
+i k m q l	पाऊस
+/ s m q u	घेऊन
+t k m q u	जाऊन
+; s m q u	येऊन
+v k b Shift+z	आई
+Shift+h k m q	भाऊ
+c g h .	बहीण
+x k o	गाव
+' k Shift+g k	शाळा
+i q Shift+l r d	पुस्तक
+l q j Shift+\ ; k	सुऱ्या
+d k ; k Shift+z y ;	कार्यालय
+d k ; Shift+z d z e	कार्यक्रम
+o Shift+' k a Shift+z i w o h Shift+z	वर्षांपूर्वी
+l w ; k s Shift+z n ;	सूर्योदय
+i w o h Shift+z	पूर्वी
+v t Shift+z	अर्ज
+e k x Shift+z	मार्ग
+Shift+/ e Shift+z	धर्म
+o x Shift+z	वर्ग
+[ p Shift+z	खर्च
+f o Shift+` k Shift+f h Shift+z	विद्यार्थी
+f o Shift+` k Shift+f \ ; k a Shift+z u k	विद्यार्थ्यांना
+i z ' \ u	प्रश्न
+x z k e i a p k ; r	ग्रामपंचायत
+p a n z	चंद्र
+j k Shift+' \ Shift+v z	राष्ट्र
+e g k j k Shift+' \ Shift+v z	महाराष्ट्र
+j k Shift+' \ Shift+v z h ;	राष्ट्रीय
+Shift+v z d	ट्रक
+Shift+m z e	ड्रम
+f e Shift+9	मित्र
+j q i ; s	रुपये
+Shift+; i	रूप
+u Shift+s Shift+0 Shift+z Shift+r ;	नैर्ऋत्य
+Shift+j h e r h	श्रीमती
+e k u u h ;	माननीय
+l a n Shift+h Shift+z	संदर्भ
+f n u k a d	दिनांक
+d z e k a d	क्रमांक
+i Shift+r r k	पत्ता
+v t Shift+z n k j	अर्जदार
+Shift+l o k Shift+[ j h	स्वाक्षरी
+l g h	सही
+i z e k . i Shift+9	प्रमाणपत्र
+' k l u	शासन
+f u . Shift+z ;	निर्णय
+f t Shift+y g k	जिल्हा
+r k y q d k	तालुका
+v f Shift+/ d k j h	अधिकारी
+d e Shift+z p k j h	कर्मचारी
+Shift+o ; o Shift+l Shift+f k i d	व्यवस्थापक
+l f p o	सचिव
+v Shift+/ \ ; Shift+[	अध्यक्ष
+l a Shift+l Shift+f k	संस्था
+Shift+u ; k ; k y ;	न्यायालय
+i k s y h l	पोलीस
+u x j i k f y d k	नगरपालिका
+e g k u x j i k f y d k	महानगरपालिका
+m i f Shift+l Shift+f r	उपस्थित
+v u q d z e k a d	अनुक्रमांक
+u k s a n . h	नोंदणी
+e q [ \ ; e a Shift+9 h	मुख्यमंत्री
+Shift+k k u s ' \ o j	ज्ञानेश्वर
+v a r Shift+3 d j .	अंतःकरण
+d Shift+w e s j k	कॅमेरा
+c Shift+w a d	बँक
+Shift+m k Shift+w Shift+d Shift+v j	डॉक्टर
+v k Shift+w f Shift+q l	ऑफिस
+v Shift+w Shift+m	ॲड
+d k Shift+w a x z s l	काँग्रेस
+Shift+0 Shift+' h	ऋषी
+d = i k	कृपा
+v k Shift+s Shift+' Shift+/	औषध
+, s f r g k f l d	ऐतिहासिक
+f Shift+l Shift+f r h	स्थिती
+m Shift+] k s Shift+/ u	उद्बोधन
+m n \ Shift+/ \ o Shift+l r	उद्ध्वस्त
+e g Shift+r Shift+r o	महत्त्व
+r Shift+r Shift+r o Shift+k k u	तत्त्वज्ञान
+Shift+l o k r a Shift+9 \ ;	स्वातंत्र्य
+l k Shift+s a n ; Shift+z	सौंदर्य
+l a Shift+l d = r h	संस्कृती
+v k ' \ p ; Shift+z	आश्चर्य
+Shift+o ; f Shift+d r e Shift+r Shift+r o	व्यक्तिमत्त्व
+Shift+t ; s Shift+' \ Shift+b	ज्येष्ठ
+Shift+n Shift+9 i r h	छत्रपती

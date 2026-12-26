@@ -1,0 +1,32 @@
+name: Test
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Keyman's engine
+        run: sudo apt-get update && sudo apt-get install -y libkeymancore1
+      - name: Generated files are current
+        run: python3 tools/generate.py --check
+      - name: Build
+        run: npx --yes --ignore-scripts -p @keymanapp/kmc@18.0.255 kmc build .
+      - name: Typing tests
+        run: python3 tests/run.py
+      - name: Safety checks
+        run: python3 tests/safety.py

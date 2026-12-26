@@ -60,17 +60,16 @@ The [typing chart](docs/marathi_remington2_typing_chart.pdf) lists every letter,
 * **Very fast typing in Word on a Mac** can swap letters, because Keyman replaces text there in two steps. Normal typing speed is fine.
 * **No phone or tablet version yet.** It would need a touch layout.
 
-## Build it yourself
+## Contributing
 
 ```sh
-npx -p @keymanapp/kmc kmc build .
+npx -p @keymanapp/kmc@18.0.255 kmc build .   # writes build/marathi_remington2.kmp
+python3 tests/run.py                         # types every test case (Linux, needs libkeymancore1)
 ```
 
-The package is written to `build/marathi_remington2.kmp`. You can also open `marathi_remington2.kpj` in [Keyman Developer](https://keyman.com/developer/).
+[AGENTS.md](AGENTS.md) explains the files, commands and rules, for people and AI agents alike. [docs/design.md](docs/design.md) explains why the keyboard works the way it does. To try the whole keyboard by hand, type the [test passage](docs/test-passage.md).
 
-To change a key, edit the key table in Section 1 of [`source/marathi_remington2.kmn`](source/marathi_remington2.kmn). The typing rules in Section 2 follow the table. Update `source/marathi_remington2.kvks` as well, so the on-screen keyboard matches.
-
-[`docs/test-passage.md`](docs/test-passage.md) has a passage that uses the whole keyboard.
+Please report security problems as described in [SECURITY.md](SECURITY.md).
 
 ## Licence
 

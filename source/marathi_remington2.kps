@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <System>
+    <KeymanDeveloperVersion>18.0.0</KeymanDeveloperVersion>
+    <FileVersion>7.0</FileVersion>
+  </System>
+  <Options>
+    <ExecuteProgram></ExecuteProgram>
+    <ReadMeFile>readme.htm</ReadMeFile>
+    <LicenseFile>..\LICENSE.md</LicenseFile>
+    <WelcomeFile>welcome.htm</WelcomeFile>
+    <FollowKeyboardVersion/>
+  </Options>
+  <StartMenu>
+    <Folder></Folder>
+    <Items/>
+  </StartMenu>
+  <Info>
+    <Name URL="">Marathi Remington 2</Name>
+    <Copyright URL="">(c) 2026 Apoorv Deshmukh</Copyright>
+    <Author URL="">Apoorv Deshmukh</Author>
+    <WebSite URL="https://github.com/apoorvdeshmukh/marathi-remington2">https://github.com/apoorvdeshmukh/marathi-remington2</WebSite>
+    <Description URL="">Marathi typewriter (Shree-Lipi Remington 2) layout that types Unicode.</Description>
+  </Info>
+  <Files>
+    <File>
+      <Name>..\build\marathi_remington2.kmx</Name>
+      <Description></Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.kmx</FileType>
+    </File>
+    <File>
+      <Name>..\build\marathi_remington2.kvk</Name>
+      <Description></Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.kvk</FileType>
+    </File>
+    <File>
+      <Name>welcome.htm</Name>
+      <Description></Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.htm</FileType>
+    </File>
+    <File>
+      <Name>readme.htm</Name>
+      <Description></Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.htm</FileType>
+    </File>
+    <File>
+      <Name>..\LICENSE.md</Name>
+      <Description></Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.md</FileType>
+    </File>
+  </Files>
+  <Keyboards>
+    <Keyboard>
+      <Name>Marathi Remington 2</Name>
+      <ID>marathi_remington2</ID>
+      <Version>1.5</Version>
+      <Languages>
+        <Language ID="mr">Marathi</Language>
+      </Languages>
+    </Keyboard>
+  </Keyboards>
+</Package>

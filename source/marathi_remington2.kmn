@@ -1,0 +1,331 @@
+c Marathi Remington 2 (typewriter) keyboard, Unicode output, for Keyman.
+c
+c Keys follow Shree-Lipi's RAMING2 keyboard help file and on-screen keyboard.
+c To change a key, edit SECTION 1 only. Each "K" store lines up, position by
+c position, with the "U" store below it. SECTION 2 adapts by itself.
+c If you change a key, also change it in marathi_remington2.kvks (on-screen picture).
+
+store(&VERSION) '10.0'
+store(&NAME) 'Marathi Remington 2'
+store(&COPYRIGHT) '(c) 2026 Apoorv Deshmukh'
+store(&KEYBOARDVERSION) '1.5'
+store(&TARGETS) 'windows macosx linux'
+store(&VISUALKEYBOARD) 'marathi_remington2.kvks'
+
+begin Unicode > use(main)
+
+c ======================================================================
+c SECTION 1: KEY TABLE
+c ======================================================================
+
+c --- Full consonants ---
+store(fullK) \
+   [K_D]            [K_LBRKT]        [K_X]            [K_SLASH]        [K_P]            [SHIFT K_N]      [K_T] \
+   [SHIFT K_PERIOD] [SHIFT K_V]      [SHIFT K_B]      [SHIFT K_M]      [SHIFT K_COMMA]  [K_PERIOD] \
+   [K_R]            [SHIFT K_F]      [K_N]            [SHIFT K_SLASH]  [K_U]            [K_I]            [SHIFT K_Q] \
+   [K_C]            [SHIFT K_H]      [K_E]            [K_COLON]        [K_J]            [K_Y]            [SHIFT K_G] \
+   [K_O]            [K_QUOTE]        [SHIFT K_QUOTE]  [K_L]            [K_G]     
+store(fullU) \
+   U+0915           U+0916           U+0917           U+0918           U+091A           U+091B           U+091C \
+   U+091D           U+091F           U+0920           U+0921           U+0922           U+0923 \
+   U+0924           U+0925           U+0926           U+0927           U+0928           U+092A           U+092B \
+   U+092C           U+092D           U+092E           U+092F           U+0930           U+0932           U+0933 \
+   U+0935           U+0936           U+0937           U+0938           U+0939
+
+c --- Half consonants (the halant is added automatically) ---
+store(halfK) \
+   [SHIFT K_D]      [SHIFT K_X]      [SHIFT K_P]      [SHIFT K_T]      [SHIFT K_R]      [SHIFT K_U]      [SHIFT K_I] \
+   [SHIFT K_C]      [SHIFT K_E]      [SHIFT K_Y]      [SHIFT K_L]  [SHIFT K_O]
+store(halfU) \
+   U+0915           U+0917           U+091A           U+091C           U+0924           U+0928           U+092A \
+   U+092C           U+092E           U+0932           U+0938           U+0935
+
+c --- Ready-made conjuncts: first letter + halant + second letter ---
+store(conjK)   [SHIFT K_BKQUOTE] [SHIFT K_8] [SHIFT K_9] [SHIFT K_J] [SHIFT K_K] [SHIFT K_LBRKT] [SHIFT K_RBRKT]   c dya dva tra shra jnya ksha dba
+store(conjU1)  U+0926            U+0926      U+0924      U+0936      U+091C      U+0915          U+0926
+store(conjU2)  U+092F            U+0935      U+0930      U+0930      U+091E      U+0937          U+092C
+
+c --- Vowel signs (ikar and kana are handled separately below) ---
+c                 ii      u       uu      r          e       ai
+store(matraK)    [K_H]   [K_Q]   [K_W]   [K_EQUAL]  [K_S]   [SHIFT K_S]
+store(matraU)    U+0940  U+0941  U+0942  U+0943     U+0947  U+0948
+
+c --- Keys used by the typing logic ---
+store(ikarK)     [K_F]                      c i-matra, typed BEFORE the letter
+store(kanaK)     [K_K] [SHIFT K_A]          c aa-matra / vertical bar
+store(rephK)     [SHIFT K_Z]                c reph, typed AFTER the letter
+store(rakarK)    [K_Z]                      c rakar, typed after the letter
+store(halantK)   [SHIFT K_EQUAL] [RALT K_U]   c halant key, third-layer U
+store(linkK)     [K_BKSLASH]                   c Lk only
+store(hfK)       [SHIFT K_BKSLASH]             c Hf (half form)
+store(candraK)   [SHIFT K_W]
+store(anusvaraK) [K_A]
+store(nuktaK)    [RALT K_BKQUOTE]            c not on the Shree-Lipi chart
+store(ekarK)     [K_S]
+store(aikarK)    [SHIFT K_S]
+store(ukarK)     [K_Q] [K_W]
+store(rukarK)    [K_EQUAL]
+store(dandaK)    [SHIFT K_1]
+store(colonK)    [SHIFT K_3]
+
+c --- Independent vowels ---
+c                 a       i       u       e          vocalic r
+store(vowelK)    [K_V]   [K_B]   [K_M]   [K_COMMA]  [SHIFT K_0]
+store(vowelU)    U+0905  U+0907  U+0909  U+090F     U+090B
+
+c --- Digits: Devanagari normally, 0-9 with right Option + Shift ---
+store(digitK)    [K_0] [K_1] [K_2] [K_3] [K_4] [K_5] [K_6] [K_7] [K_8] [K_9]
+store(digitU)    U+0966 U+0967 U+0968 U+0969 U+096A U+096B U+096C U+096D U+096E U+096F
+store(latinK)  [SHIFT RALT K_0] [SHIFT RALT K_1] [SHIFT RALT K_2] [SHIFT RALT K_3] [SHIFT RALT K_4] \
+                 [SHIFT RALT K_5] [SHIFT RALT K_6] [SHIFT RALT K_7] [SHIFT RALT K_8] [SHIFT RALT K_9]
+store(latinU)    "0123456789"
+
+c --- Punctuation from the Shree-Lipi chart ---
+store(punctK)    [K_BKQUOTE] [SHIFT K_1] [SHIFT K_2] [SHIFT K_3] [SHIFT K_4] [SHIFT K_5] [SHIFT K_6] [SHIFT K_7] [K_HYPHEN] [K_RBRKT] [SHIFT K_HYPHEN]
+store(punctU)    "?"         U+0964      "/"         ":"         "="         "-"         U+2018      U+2019      "%"        ","       "."
+
+c --- THIRD LAYER (Shree-Lipi: Ctrl+Space, then the key) ---
+c "L" stores are the key after Ctrl+Space; "R" stores are the one-step
+c version, right Option + the same key. Keep each L, R and U store in step.
+c                 nga        nya
+store(l3fullL)   [K_A]      [K_G]
+store(l3fullR)   [RALT K_A] [RALT K_G]
+store(l3fullU)   U+0919     U+091E
+c                 qa         khha       ghha       dddha      fa      (letter + nukta)
+store(l3nukL)    [K_H]      [K_J]      [K_K]      [K_X]      [K_Z]
+store(l3nukR)    [RALT K_H] [RALT K_J] [RALT K_K] [RALT K_X] [RALT K_Z]
+store(l3nukU)    U+0915     U+0916     U+0917     U+0921     U+092B
+c                 uu    rr    divide times   en dash    em dash
+store(l3charL)   [K_I] [K_4] [K_7] [K_8]     [K_HYPHEN] [K_EQUAL] \
+                 [K_V] [K_M] [K_C] [K_S] [K_B] [K_N] [K_O]
+store(l3charR)   [RALT K_I] [RALT K_4] [RALT K_7] [RALT K_8] [RALT K_HYPHEN] [RALT K_EQUAL] \
+                 [RALT K_V] [RALT K_M] [RALT K_C] [RALT K_S] [RALT K_B] [RALT K_N] [RALT K_O]
+store(l3charU)   U+090A U+0960 U+00F7 U+00D7 U+2013 U+2014 \
+                 "(" "+" U+2018 U+093D ")" "*" U+0950
+
+c --- SPECIAL KEYS (Shree-Lipi: Ctrl+Shift+1, then the key) ---
+store(spK)       [K_U] [K_Q] [K_A] [K_R] [K_PERIOD] [SHIFT K_4] [K_G] [K_LBRKT] [K_RBRKT] \
+                 [SHIFT K_W] [SHIFT K_8] [K_SLASH] [K_L] [SHIFT K_L] [K_K] [SHIFT K_K] \
+                 [SHIFT K_BKSLASH] [K_HYPHEN] [SHIFT K_HYPHEN] [K_QUOTE] [SHIFT K_QUOTE] [K_EQUAL]
+store(spU)       U+0950 U+093D U+093C U+0944 U+0964 U+20B9 U+0952 "[" "]" \
+                 U+0970 U+00D7 U+00F7 U+0962 U+090C U+0963 U+0961 \
+                 U+0965 U+2014 U+2013 U+0951 U+1CDA U+0952
+
+c --- Prefix keys. The right Option versions are for macOS, which often ---
+c --- keeps Ctrl+Space for itself, to switch input sources ---
+c --- Do not add LALT rules: Keyman for Mac lets both Option keys act as RALT ---
+c --- only when the keyboard has no left Alt rules at all ---
+store(l3Prefix)  [CTRL K_SPACE] [RALT K_SPACE]
+store(spPrefix)  [SHIFT CTRL K_1] [RALT K_BKSLASH]
+
+c --- Additions that are not in Shree-Lipi: spare right Option keys ---
+c                 !          visarga    rupee      double quotes             ;
+store(extraK)    [RALT K_1] [RALT K_3] [RALT K_R] [RALT K_LBRKT] [RALT K_RBRKT] [RALT K_COLON] \
+                 [RALT K_QUOTE] [SHIFT RALT K_QUOTE] [RALT K_COMMA] [RALT K_PERIOD]
+store(extraU)    "!" U+0903 U+20B9 U+201C U+201D ";" U+0027 U+0022 U+200C U+200D
+
+c ======================================================================
+c SECTION 2: TYPING LOGIC
+c ======================================================================
+
+c All consonants (including nukta forms), vowel signs, and bindu-type marks
+store(C)   U+0915 .. U+0939
+store(M)   U+093E .. U+094C
+store(B)   U+0901 .. U+0903
+store(V)   U+0905 .. U+0914 U+0960 U+0972
+
+group(main) using keys
+
+c ---------- Plain output ----------
++ any(fullK)     > index(fullU,1)
++ any(halfK)     > index(halfU,1) U+094D
++ any(conjK)     > index(conjU1,1) U+094D index(conjU2,1)
++ any(matraK)    > index(matraU,1)
++ any(vowelK)    > index(vowelU,1)
++ any(digitK)    > index(digitU,1)
++ any(latinK)    > index(latinU,1)
++ any(punctK)    > index(punctU,1)
++ any(extraK)    > index(extraU,1)
++ any(kanaK)     > U+093E
++ any(halantK)   > U+094D
++ any(candraK)   > U+0945
++ any(anusvaraK) > U+0902
++ any(nuktaK)    > U+093C
++ any(rakarK)    > U+094D U+0930
++ [SHIFT K_COLON] > U+0930 U+0942    c ruu
+
+c ---------- Third layer ----------
++ any(l3Prefix) > dk(l3)
+dk(l3) + any(l3Prefix) > nul
++ any(l3fullR) > index(l3fullU,1)
++ any(l3nukR)  > index(l3nukU,1) U+093C
++ any(l3charR) > index(l3charU,1)
++ [RALT K_P]   > U+0924 U+094D U+0924       c tta
++ [RALT K_F]   > U+094D U+092F              c joined ya
+dk(l3) + any(l3fullL) > index(l3fullU,2)
+dk(l3) + any(l3nukL)  > index(l3nukU,2) U+093C
+dk(l3) + any(l3charL) > index(l3charU,2)
+dk(l3) + [K_P] > U+0924 U+094D U+0924
+dk(l3) + [K_F] > U+094D U+092F
+dk(l3) + [K_U] > U+094D
+
+c the same letters when an i-matra is waiting
+dk(i) + any(l3fullR) > index(l3fullU,2) U+093F
+dk(i) + any(l3nukR)  > index(l3nukU,2) U+093C U+093F
+dk(i) + [RALT K_P]  > U+0924 U+094D U+0924 U+093F
+dk(i) dk(l3) + any(l3fullL) > index(l3fullU,3) U+093F
+dk(i) dk(l3) + any(l3nukL)  > index(l3nukU,3) U+093C U+093F
+dk(i) dk(l3) + [K_P]  > U+0924 U+094D U+0924 U+093F
+
+c joined ya and halant after a finished i-matra
+any(C) U+093F + [RALT K_F]    > index(C,1) U+094D U+092F U+093F
+any(C) U+093F dk(l3) + [K_F]  > index(C,1) U+094D U+092F U+093F
+any(C) U+093F dk(l3) + [K_U]  > index(C,1) U+094D dk(i)
+
+c ---------- Special keys ----------
++ any(spPrefix) > dk(sp)
+dk(sp) + any(spPrefix) > nul
+dk(sp) + any(spK) > index(spU,2)
+dk(sp) + [K_W] > U+0936 U+094D U+0930       c shra shape used for shru
+U+0930 dk(sp) + [K_A] > U+0931
+U+0928 dk(sp) + [K_A] > U+0929
+U+0933 dk(sp) + [K_A] > U+0934
+
+c ---------- Shra + Lk drops the rakar: J then Lk then p = shcha ----------
+U+0936 U+094D U+0930 + any(linkK) > U+0936 U+094D
+U+0936 U+094D U+0930 U+093F + any(linkK) > U+0936 U+094D dk(i)
+
+c ---------- Half letter + kana = full letter ----------
+any(C) U+094D + any(kanaK) > index(C,1)
+
+c ---------- Lk and Hf ----------
+c Lk adds a plain halant, so the next letter joins it as a conjunct.
+c Hf adds halant + ZWJ, which keeps the half shape visible.
+c ra + Hf gives the Marathi "eyelash" ra, as in tarhaa and dusaryaa.
++ any(hfK)                      > U+094D U+200D
+U+094D + any(hfK)               > U+094D U+200D
+U+0930 + any(hfK)               > U+0931 U+094D
+U+094D + any(halantK)           > U+094D
+U+094D U+200D + [K_BKSP]        > nul
+any(C) U+094D U+200D + any(kanaK) > index(C,1)
+
+c ---------- i-matra is typed first, but stored after the consonant ----------
+c dk(i) means "this i-matra is still waiting for its consonant"
+c Nothing is shown until the consonant arrives. A visible loose i-matra has to
+c be deleted again, and Microsoft Word then also deletes the anusvara or space
+c before it. Pressing the key twice types a loose i-matra on purpose.
++ any(ikarK) > dk(i)
+dk(i) + any(ikarK) > U+093F
+dk(i) + [K_BKSP] > nul
+dk(i) + any(fullK)  > index(fullU,2) U+093F
+dk(i) + any(conjK)  > index(conjU1,2) U+094D index(conjU2,2) U+093F
+dk(i) + any(halfK)  > index(halfU,2) U+094D dk(i)
+dk(i) + any(rephK)  > U+0930 U+094D dk(i)
+any(C) U+094D dk(i) + any(kanaK) > index(C,1) U+093F
+any(C) U+093F + any(halantK)  > index(C,1) U+094D dk(i)
+any(C) U+093C U+093F + any(halantK) > index(C,1) U+093C U+094D dk(i)
+any(C) U+093C U+093F + any(rakarK)  > index(C,1) U+093C U+094D U+0930 U+093F
+any(C) U+093F + any(hfK)  > index(C,1) U+094D U+200D dk(i)
+U+0930 U+093F + any(hfK)  > U+0931 U+094D dk(i)
+any(C) U+093F + any(rakarK)     > index(C,1) U+094D U+0930 U+093F
+
+c ---------- Reph is typed last, but stored before the whole cluster ----------
++ any(rephK) > U+0930 U+094D
+U+0907 + any(rephK) > U+0908
+U+090B + any(rephK) > U+0930 U+094D U+090B
+
+any(C) + any(rephK) > U+0930 U+094D context
+any(C) any(M) + any(rephK) > U+0930 U+094D context
+any(C) any(B) + any(rephK) > U+0930 U+094D context
+any(C) any(M) any(B) + any(rephK) > U+0930 U+094D context
+any(C) U+093C + any(rephK) > U+0930 U+094D context
+any(C) U+093C any(M) + any(rephK) > U+0930 U+094D context
+
+any(C) U+094D any(C) + any(rephK) > U+0930 U+094D context
+any(C) U+094D any(C) any(M) + any(rephK) > U+0930 U+094D context
+any(C) U+094D any(C) any(B) + any(rephK) > U+0930 U+094D context
+any(C) U+094D any(C) any(M) any(B) + any(rephK) > U+0930 U+094D context
+
+any(C) U+094D any(C) U+094D any(C) + any(rephK) > U+0930 U+094D context
+any(C) U+094D any(C) U+094D any(C) any(M) + any(rephK) > U+0930 U+094D context
+any(C) U+094D any(C) U+094D any(C) any(B) + any(rephK) > U+0930 U+094D context
+any(C) U+094D any(C) U+094D any(C) any(M) any(B) + any(rephK) > U+0930 U+094D context
+
+any(C) U+094D U+200D any(C) + any(rephK) > U+0930 U+094D context
+any(C) U+094D U+200D any(C) any(M) + any(rephK) > U+0930 U+094D context
+any(C) U+094D U+200D any(C) any(B) + any(rephK) > U+0930 U+094D context
+any(C) U+094D U+200D any(C) any(M) any(B) + any(rephK) > U+0930 U+094D context
+
+c ---------- Letters built from parts ----------
+U+0905 + any(kanaK)     > U+0906          c a + kana = aa
+U+0905 U+0902 + any(kanaK) > U+0906 U+0902
+U+0905 + any(candraK)   > U+0972          c Marathi candra a
+U+0906 + any(candraK)   > U+0911          c candra o
+U+0906 + any(ekarK)     > U+0913          c o
+U+0906 + any(aikarK)    > U+0914          c au
+U+0909 + any(ukarK)     > U+090A          c uu
+U+090F + any(ekarK)     > U+0910          c ai
+U+090F + any(candraK)   > U+090D
+U+090B + any(rukarK)    > U+0960
+
+U+093E + any(ekarK)     > U+094B          c kana then matra
+U+093E + any(aikarK)    > U+094C
+U+093E + any(candraK)   > U+0949
+U+0947 + any(kanaK)     > U+094B          c matra then kana
+U+0948 + any(kanaK)     > U+094C
+U+0945 + any(kanaK)     > U+0949
+U+0943 + any(rukarK)    > U+0944
+
+c ---------- Candrabindu = candra + anusvara, in either order ----------
+U+0945 + any(anusvaraK) > U+0901
+U+0949 + any(anusvaraK) > U+093E U+0901
+U+0972 + any(anusvaraK) > U+0905 U+0901
+U+0911 + any(anusvaraK) > U+0906 U+0901
+U+0902 + any(candraK)   > U+0901
+
+c ---------- Anusvara typed before the vowel sign: swap into stored order ----------
+U+0902 + any(matraK)    > index(matraU,2) U+0902
+U+0902 + any(kanaK)     > U+093E U+0902
+U+093E U+0902 + any(ekarK)  > U+094B U+0902
+U+093E U+0902 + any(aikarK) > U+094C U+0902
+U+0947 U+0902 + any(kanaK)  > U+094B U+0902
+U+0948 U+0902 + any(kanaK)  > U+094C U+0902
+
+c ---------- Nukta letters that have their own code point ----------
+U+0930 + any(nuktaK) > U+0931
+U+0928 + any(nuktaK) > U+0929
+U+0933 + any(nuktaK) > U+0934
+
+c ---------- Lk (backslash), and Lk as a prefix that needs no modifier ----------
+c One Lk after a letter links it to the next one. A second Lk turns that into
+c the third-layer prefix, and a third Lk into the special-key prefix.
+c dk(k) marks a halant typed with Lk, so half letter + Lk is left alone.
++ any(linkK) > dk(l1)
+any(C) + any(linkK) > dk(k) index(C,1) U+094D
+any(C) U+093C + any(linkK) > context U+094D
+any(C) U+094D any(C) + any(linkK) > context U+094D
+U+094D + any(linkK) > U+094D
+any(C) U+093F + any(linkK) > index(C,1) U+094D dk(i)
+any(C) U+093C U+093F + any(linkK) > index(C,1) U+093C U+094D dk(i)
+
+dk(l1) + any(linkK) > dk(l3)
+dk(k) any(C) U+094D + any(linkK) > index(C,2) dk(l3)
+any(C) U+094D any(C) U+094D + any(linkK) > index(C,1) U+094D index(C,3) dk(l3)
+any(C) U+093C U+094D + any(linkK) > index(C,1) U+093C dk(l3)
+any(C) U+094D dk(i) + any(linkK) > index(C,1) U+093F dk(l3)
+dk(l3) + any(linkK) > dk(sp)
+dk(sp) + any(linkK) > nul
+
+c ---------- Visarga or colon ----------
+c Shree-Lipi uses one key for both. After a letter it is a visarga;
+c after a digit, space or punctuation it is a colon. Press it again
+c after a letter to get a colon instead.
+any(C) + any(colonK) > context U+0903
+any(V) + any(colonK) > context U+0903
+any(M) + any(colonK) > context U+0903
+U+0903 + any(colonK) > ":"
+
+c ---------- Double taps ----------
+U+0964 + any(dandaK) > U+0965             c danda twice = double danda
+U+2018 + [SHIFT K_6] > U+201C             c single quote twice = double quote
+U+2019 + [SHIFT K_7] > U+201D
